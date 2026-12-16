@@ -1,11 +1,11 @@
-package orientaçãoObjetoConstrutorThisSobrecargaEncapsolamento;
+package application;
 
 import java.util.Locale;
 import java.util.Scanner;
 
-import entidedies.entideides;
+import entity.entity;
 
-public class exercicioFixaçao {
+public class application {
 
 	public static void main(String[] args) {
 		Locale.setDefault(Locale.US);
@@ -18,13 +18,13 @@ public class exercicioFixaçao {
 		String nome = sc.nextLine();
 		System.out.printf("Is there na initial deposit (y/n)?");
 		char resp = sc.next().charAt(0);
-		entideides minhaconta;
+		entity minhaconta;
 		if (resp == 'y') {
 			System.out.print("Enter initial deposit value: ");
 			double depositoInicial = sc.nextDouble();
-			minhaconta = new entideides(conta, nome, depositoInicial);
+			minhaconta = new entity(conta, nome, depositoInicial);
 		} else {
-			minhaconta = new entideides(conta, nome);
+			minhaconta = new entity(conta, nome);
 		}
 
 		System.out.println();

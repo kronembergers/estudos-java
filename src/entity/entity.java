@@ -1,6 +1,6 @@
-package entidedies;
+package entity;
 
-public class entideides {
+public class entity {
 	private int conta;
 	private  String nome;
     private double saldo;
@@ -9,7 +9,7 @@ public class entideides {
 	
 
 
- public entideides(int conta , String nome) {
+ public entity(int conta , String nome) {
 		
 		this.conta = conta;
 		this.nome = nome;
@@ -17,7 +17,7 @@ public class entideides {
 
 
 
-    public entideides(int conta, String nome, double depositoInicial) {
+    public entity(int conta, String nome, double depositoInicial) {
    	   this.conta = conta;
    		this.nome = nome;
    		deposito(depositoInicial);
