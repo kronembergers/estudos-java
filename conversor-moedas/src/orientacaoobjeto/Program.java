@@ -1,4 +1,4 @@
-package orientaçãoObjeto;
+package orientacaoobjeto;
 
 import java.util.Locale;
 import java.util.Scanner;
