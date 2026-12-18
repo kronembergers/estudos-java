@@ -48,11 +48,11 @@ git clone https://github.com/kronembergers/estudos-java.git
 
 2. Abra o Eclipse IDE.
 3. Vá em File, Open Projects from File System, e selecione a pasta do projeto desejado dentro do repositório.
-4. Execute a classe com o método main do projeto desejado: `Program` nos vetores e no conversor de moedas, ou `aplicativo` na conta bancária.
+4. Execute a classe com o método main do projeto desejado: aplicativo na conta bancária, Program no conversor de moedas, ou a classe do exercício na pasta vetores.
 
 ## Próximos passos
 
-Continuar a trilha do curso com herança, polimorfismo, interfaces e tratamento de exceções.
+Continuar a trilha do curso com mais exercícios de vetores, herança, polimorfismo, interfaces e tratamento de exceções.
 
 ## Autor
 
