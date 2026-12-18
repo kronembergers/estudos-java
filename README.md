@@ -6,11 +6,11 @@ Repositório com os exercícios que faço enquanto estudo Java, a partir do curs
 
 Cada assunto ou projeto fica em uma pasta própria, com o código-fonte completo.
 
-**vetores**: exercício de vetores em console. O usuário informa quantos números vai digitar, depois digita cada um, e o programa calcula e mostra a média das alturas com duas casas decimais.
+**vetores**: exercício de vetores no console. O usuário informa quantos números vai digitar, depois digita cada um, e o programa calcula e mostra a média das alturas com duas casas decimais.
 
 **conta-bancaria**: programa de console que simula uma conta bancária. O usuário informa o número da conta, o titular e, se quiser, um depósito inicial. Depois o programa faz um depósito e um saque, mostrando os dados da conta a cada etapa. Cada saque desconta uma taxa fixa de 5 dólares, além do valor sacado.
 
-**conversor-moedas**: programa de console que calcula quanto se paga em reais para comprar uma quantia em dólares. O usuário informa a cotação do dólar e a quantidade, e o programa aplica 6% de IOF sobre o valor convertido.
+**conversor-moedas**: programa de console que calcula quanto se paga em reais para comprar um valor em dólares. O usuário informa a cotação do dólar e a quantidade, e o programa aplica 6% de IOF sobre o valor convertido.
 
 Os conceitos praticados são:
 
@@ -48,7 +48,7 @@ git clone https://github.com/kronembergers/estudos-java.git
 
 2. Abra o Eclipse IDE.
 3. Vá em File, Open Projects from File System, e selecione a pasta do projeto desejado dentro do repositório.
-4. Execute a classe com o método main do projeto desejado: aplicativo na conta bancária, Program no conversor de moedas, ou a classe do exercício na pasta vetores.
+4. Execute a classe com o método `main` do projeto desejado: `aplicativo` na conta bancária, `Program` no conversor de moedas, ou a classe do exercício na pasta `vetores`.
 
 ## Próximos passos
 
